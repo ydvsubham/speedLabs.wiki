@@ -27,7 +27,7 @@
 >4.  column['status'] : int(1), not null, default(1)   
 
 ***
-#Table Used
+# Table Used
 * team_leader : fetch all the team leader
 * team_employee : fetch all the employees
 * team_employee_map : Map the employees with their team leader
@@ -36,14 +36,11 @@
 
 # Models
 ### 	Leader
-*  It contains the 'team_leader ' table .
-* All fetching , updating, inserting, etc related to table 'team_leader ' is done using this models 
+* Table : 'team_leader ' 
 ### 	Employee
- * It contains the ‘team_employee ’ table 
- *  All fetching , updating, inserting, etc related to table ‘team_employee ’ is done using this models.
+ * Table :  ‘team_employee ’ 
 ### 	Mapping
- *  It contains the "team_employee_map" table .
-*  All fetching , updating, inserting, etc related to table "team_employee_map" is done using this models.
+ *  Table : "team_employee_map" 
 
 ***
 
