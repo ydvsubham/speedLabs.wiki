@@ -25,15 +25,17 @@
 ***
 # AddBatch's functions 
 ## 1. index() 
-*  This function fetch all list of all team leader and their corresponding team-member from table 
+*  This function fetch all the meeting and its details .
+*  This function fetch list of all batch with their corresponding students list and their details. 
 
 ### Variable used :- 
-| Variable      | Type          | data |
+| Variable      | Type          | data   |
 | ------------- | ------------- |------- |
-| $query  | Array  | List of all team leader and thier details |
-| $data['client'] | Array  | List of all team leader , thier details and thier  with corresponding team member and thier details |
+| $data['result']  | Array  | List of all meeting |
+| $data['batch'] | Array  | List of all Batches |
+| $data['batchmap'] | Array  | List of all Student|
 
-## 2.	upadate_laeder() 
+## 2.	schedule_meeting()
 *  This function Update  data related of table team_employee_map
 ### Variable used :- 
 | Variable      | Type          | data |
