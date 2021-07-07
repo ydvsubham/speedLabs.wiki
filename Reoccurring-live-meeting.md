@@ -61,10 +61,10 @@
 # Home's functions 
 ## 1. Index() 
 *  This function fetch all the meeting and its details  and display them using ‘index.php’ file in view folder.
-| Variable      | Type          | data   |
-| ------------- | ------------- |------- |
-| $data['result'] | Array  | List of all meeting |
-| $data['category'] | Array  | List of all category |
+| Variable          | Type          | data                 |
+| ----------------- | ------------- |--------------------- |
+| $data['result']   | Array         | List of all meeting  |
+| $data['category'] | Array         | List of all category |
 
 ## 2.	schedule_meeting() 
 * This function insert all data related to the Scheduling of meeting  into the table 'live_class_meeting' , ‘liveclass_monthly_meet’(if meeting type is weekly) , "liveclas_weekly_meet"(if meeting type is Monthly).
