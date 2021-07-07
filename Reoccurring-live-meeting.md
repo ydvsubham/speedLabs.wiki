@@ -33,6 +33,14 @@
 
 ***
 
+# Tables Used
+* liveclas_weekly_meet  : fetch all the Meeting
+* liveclas_weekly_meet: fetch all detials of weekly meeting
+* liveclass_monthly_meet: fetch All details of monthly meeting
+
+***
+
+
 # Models
 ### 	Mymodel 
 *  It contains the 'live_class_meeting' table .
