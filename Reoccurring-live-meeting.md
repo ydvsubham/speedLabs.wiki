@@ -31,6 +31,8 @@
 >* it will be set to 0 once meeting is expired exceed the last date.
 >* int(1), not null, default(1)
 
+***
+
 # Models
 ### 	Mymodel 
 *  It contains the 'live_class_meeting' table .
@@ -42,10 +44,12 @@
  *  It contains the "liveclas_weekly_meet" table .
 *  All fetching , updating, inserting, etc related to table "liveclas_weekly_meet" is done using this models.
 
+***
 
 # Controller  
 > Name: Home
 
+***
 # Home's functions 
 ## 1. Index() 
 *  This function fetch all the meeting and its details  and display them using ‘index.php’ file in view folder.
@@ -68,3 +72,5 @@
 ## 5.	student_index()
 * This function fetch all the meeting and its details  and display them using ‘index.php’ file in view/student folder for a particular  user.
 
+
+***
