@@ -36,8 +36,9 @@
 | $data['batchmap'] | Array  | List of all Student|
 
 ## 2.	schedule_meeting()
-*  This function Update  data related of table team_employee_map
+*  This function insert all data related to the Scheduling of meeting.
+
 ### Variable used :- 
 | Variable      | Type          | data |
 | ------------- | ------------- |------- |
-| $employee_map_id | Array  | list of all team employee id  |
+| $studentlist  | Array  | list of all Student selected for meeting  |
