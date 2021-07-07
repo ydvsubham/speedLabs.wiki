@@ -27,6 +27,12 @@
 >4.  column['status'] : int(1), not null, default(1)   
 
 ***
+#Table Used
+* team_leader : fetch all the team leader
+* team_employee : fetch all the employees
+* team_employee_map : Map the employees with their team leader
+
+***
 
 # Models
 ### 	Leader
