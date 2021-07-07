@@ -43,14 +43,11 @@
 
 # Models
 ### 	Mymodel 
-*  It contains the 'live_class_meeting' table .
-* All fetching , updating, inserting, etc related to table 'live_class_meeting' is done using this models 
+*  Table : 'live_class_meeting'  
 ### 	Monthly 
- * It contains the ‘liveclass_monthly_meet’ table 
- *  All fetching , updating, inserting, etc related to table ‘liveclass_monthly_meet’ is done using this models.
+* Table :  ‘liveclass_monthly_meet’ 
 ### 	Weekly 
- *  It contains the "liveclas_weekly_meet" table .
-*  All fetching , updating, inserting, etc related to table "liveclas_weekly_meet" is done using this models.
+* Table : "liveclas_weekly_meet" 
 
 ***
 
