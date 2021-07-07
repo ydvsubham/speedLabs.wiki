@@ -4,6 +4,9 @@
 ***
 
 # Tables Used
+* liveclas_weekly_meet  : fetch all the Meeting
+* liveclas_weekly_meet: fetch all detials of weekly meeting
+* liveclass_monthly_meet: fetch All details of monthly meeting
 * liveclass_batch : fetch all the batches
 * liveclass_batch_mapping : fetch all the Student's id of batches
 * user_detail: fetch Student details
