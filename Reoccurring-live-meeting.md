@@ -61,6 +61,7 @@
 # Home's functions 
 ## 1. Index() 
 *  This function fetch all the meeting and its details  and display them using ‘index.php’ file in view folder.
+
 | Variable          | Type          | data                 |
 | ----------------- | ------------- |--------------------- |
 | $data['result']   | Array         | List of all meeting  |
@@ -68,6 +69,7 @@
 
 ## 2.	schedule_meeting() 
 * This function insert all data related to the Scheduling of meeting  into the table 'live_class_meeting' , ‘liveclass_monthly_meet’(if meeting type is weekly) , "liveclas_weekly_meet"(if meeting type is Monthly).
+
 | Variable      | Type          | data   |
 | ------------- | ------------- |------- |
 | $data | Array  | inserting to live_class_meeting table |
@@ -76,6 +78,7 @@
 
 ## 3.	index_update() 
 * This function fetch all the meeting’s  details of particular meeting that needs to be updated  
+
 | Variable      | Type          | data   |
 | ------------- | ------------- |------- |
 | $data | Array  | fetching to particular meeting's details |
@@ -84,6 +87,7 @@
 ## 4.	schedule_meeting_update(): 
 * This function Updates all data of particular meeting which is already scheduled .
 *	Updating  tables : 'live_class_meeting' , ‘liveclass_monthly_meet’(if meeting type is weekly) , "liveclas_weekly_meet"(if meeting type is Monthly).
+
 | Variable      | Type          | data   |
 | ------------- | ------------- |------- |
 | $data | Array  | Update to live_class_meeting table |
@@ -92,6 +96,7 @@
 
 ## 5.	student_index()
 * This function fetch all the meeting and its details  and display them using ‘index.php’ file in view/student folder for a particular  user.
+
 | Variable      | Type          | data   |
 | ------------- | ------------- |------- |
 | $data | Array  | fetch all list of meeting for particular student |
